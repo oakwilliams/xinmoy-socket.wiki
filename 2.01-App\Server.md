@@ -1,5 +1,6 @@
+# App\Server
 * Must inherit from `Xinmoy\Server\Server`.
-# 2.01.1 Methods
+## 2.01.1 Methods
 ```
 App\Server::onWorkerStart($server, $worker_id)
 ```
